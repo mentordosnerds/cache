@@ -25,7 +25,7 @@ final class CacheConfigFactory
     {
         $config = $container->has('config') ? $container->get('config') : [];
 
-        if (empty($config['cache']) && $container->has(Config::class)) {
+        if (empty($config[CacheConfig::class]) && $container->has(Config::class)) {
             $config = $container->get(Config::class)->toArray();
         }
 
