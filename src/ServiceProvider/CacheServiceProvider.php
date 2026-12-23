@@ -35,7 +35,7 @@ final class CacheServiceProvider implements ServiceProviderInterface
             $this->configProvider->getFactories()
         );
 
-        $factories['config'] = [
+        $factories['config'] = fn () => [
             CacheConfig::class => $this->configProvider->getCacheConfig(),
         ];
 
