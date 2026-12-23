@@ -33,7 +33,7 @@ final class CacheConfigFactory
             $config[CacheConfig::class]['adapter'] ?? '',
             $config[CacheConfig::class]['directory'] ?? '',
             $config[CacheConfig::class]['namespace'] ?? '',
-            $config[CacheConfig::class]['defaultLifetime'] ?? 0,
+            $config[CacheConfig::class]['default_lifetime'] ?? 0,
         );
     }
 }
