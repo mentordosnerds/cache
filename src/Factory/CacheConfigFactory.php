@@ -25,7 +25,7 @@ final class CacheConfigFactory
     {
         $config = $container->has('config') ? $container->get('config') : [];
 
-        if (empty($config['cache']) && $container->has(Config::class)) {
+        if (empty($config[CacheConfig::class]) && $container->has(Config::class)) {
             $config = $container->get(Config::class)->toArray();
         }
 
@@ -33,7 +33,7 @@ final class CacheConfigFactory
             $config[CacheConfig::class]['adapter'] ?? '',
             $config[CacheConfig::class]['directory'] ?? '',
             $config[CacheConfig::class]['namespace'] ?? '',
-            $config[CacheConfig::class]['defaultLifetime'] ?? 0,
+            $config[CacheConfig::class]['default_lifetime'] ?? 0,
         );
     }
 }
